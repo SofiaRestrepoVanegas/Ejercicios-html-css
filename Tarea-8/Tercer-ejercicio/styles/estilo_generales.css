@@ -1,0 +1,75 @@
+body{
+  background: black;
+  color: white;
+  font-family: Arial;
+
+}
+
+.inicio{
+  position: relative;
+}
+
+.inicio h1{
+  position: absolute;
+  right:180px;
+  top: 50px;
+  font-size: 60px;
+  font-weight: normal;
+}
+
+.Imagen{
+  width: 80%;
+  height: auto;
+
+}
+
+.contenedor{
+  margin: 30px;
+}
+
+.contenido{
+  display: flex;
+}
+
+.izquierda{
+  width: 70%;
+}
+
+.izquierda h2{
+  font-weight: normal;
+  font-size: 35px;
+  margin-bottom: 10px;
+   
+
+}
+
+.izquierda p{
+  font-family: Arial;
+  font-size: 16px;
+  font-weight:  bold;
+  margin-right: 90px;
+    
+}
+
+.derecha{
+  width: 30%;
+  padding-left: 30px;
+}
+
+
+.menu li{
+  border-bottom: 4px dotted white;
+  margin-bottom: 15px;
+  font-weight: bold;
+  margin-right: 80px;
+}
+
+.derecha h3{
+  font-size: 25px;
+  margin-top: 30px;
+  padding-bottom: 20px;
+}
+
+.derecha li{
+  font-weight: bold;
+}
